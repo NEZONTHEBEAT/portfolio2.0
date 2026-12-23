@@ -1307,20 +1307,24 @@
 }
 
 /* ─── HOVER EFFECT ────────────────────────────── */
-.ach-card:hover .ach-image {
+.ach-card:hover .ach-image 
+{
   opacity: 1;
   transform: scale(1.02);
 }
 
-.ach-card:hover .ach-overlay {
+.ach-card:hover .ach-overlay 
+{
   opacity: 0;
   transform: scale(0.95);
   pointer-events: none;
 }
 
 /* ─── RESPONSIVE ────────────────────────────────── */
-@media (max-width: 768px) {
-  .ach-grid {
+@media (max-width: 768px) 
+  {
+  .ach-grid 
+    {
     grid-template-columns: 1fr;
     gap: 16px;
   }
